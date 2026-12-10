@@ -49,6 +49,7 @@ These sites usually offer more than just simple word lookup 💡
 - [Latinitium Books & Audiobooks](https://store.latinitium.com/)
 - [Legonium Season One](https://www.lulu.com/shop/anthony-gibbins/legonium-season-one/paperback/product-24218945.html?page=1&pageSize=4) - a Latin story, told entirely in bricks
 - [Ancient Library](https://ancientlibrary.net/) - The Ancient Library is a complete parsing reader for the classical canon — over a thousand Greek and Latin works, presented so that every single word is clickable.
+- [Library of Alexandria](https://libraryofalexandria.com/collections/free-books) - 200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial. Includes classic Latin authors in translation.
 
 ## Podcasts
 
